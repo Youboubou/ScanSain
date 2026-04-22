@@ -1,0 +1,17 @@
+*.iml
+.gradle
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+/app/build
+local.properties
+
+# Fichiers de signature — NE JAMAIS COMMIT
+*.jks
+*.keystore
+keystore.properties
+key.properties
+signing.properties

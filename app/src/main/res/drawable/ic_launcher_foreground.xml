@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- QR code simplified icon -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M30,30 h18 v18 h-18 z M33,33 h12 v12 h-12 z M36,36 h6 v6 h-6 z"/>
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M60,30 h18 v18 h-18 z M63,33 h12 v12 h-12 z M66,36 h6 v6 h-6 z"/>
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M30,60 h18 v18 h-18 z M33,63 h12 v12 h-12 z M36,66 h6 v6 h-6 z"/>
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M60,60 h6 v6 h-6 z M66,66 h6 v6 h-6 z M72,60 h6 v6 h-6 z M60,72 h6 v6 h-6 z M72,72 h6 v6 h-6 z"/>
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M51,30 h6 v6 h-6 z M51,42 h6 v6 h-6 z M51,54 h6 v6 h-6 z M30,51 h6 v6 h-6 z M42,51 h6 v6 h-6 z"/>
+</vector>
